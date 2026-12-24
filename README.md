@@ -10,6 +10,14 @@
 
 A one-page A4 resume for chemical engineering freshers and graduate trainees. A narrow left rail holds skills, software tools and safety certificates, while the wide right column carries the profile, plant internship, projects with a process data line (throughput, yield, temperature range) and education. Serif headings with a clean sans body in a soft pine green, no photo, and it prints well in black and white.
 
+## Who this is for
+
+A one-page A4 resume for chemical engineering freshers and graduate trainees.
+
+## Keywords
+
+Reactor resume template, Reactor resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
