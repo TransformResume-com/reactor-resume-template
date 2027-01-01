@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/reactor-resume-template?ref=github)
 
-![Reactor Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2989e-7018-754c-9465-1b4451994d2d/1797864891166.webp)
+![Reactor Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2989e-7018-754c-9465-1b4451994d2d/1798846752162.webp)
 
 [Download the sample PDF](reactor-resume-template.pdf)
 
